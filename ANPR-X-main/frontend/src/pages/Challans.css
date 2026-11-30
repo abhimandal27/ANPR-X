@@ -1,0 +1,407 @@
+.challans-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* SUMMARY */
+
+.challan-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.challan-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e9ebef;
+  border-radius: 12px;
+}
+
+.challan-stat-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: #eef3fb;
+  color: #315b91;
+  flex-shrink: 0;
+}
+
+.paid-icon {
+  background: #e9f7ef;
+  color: #238451;
+}
+
+.pending-icon {
+  background: #fff5df;
+  color: #ad791c;
+}
+
+.fine-icon {
+  background: #f0edfc;
+  color: #7259b4;
+}
+
+.challan-stat-card span {
+  color: #858b96;
+  font-size: 12px;
+}
+
+.challan-stat-card h2 {
+  margin: 5px 0 0;
+  color: #202632;
+  font-size: 23px;
+  font-weight: 650;
+}
+
+.challan-stat-card .fine-amount {
+  font-size: 19px;
+}
+
+/* MAIN PANEL */
+
+.challan-panel,
+.violation-panel {
+  background: #fff;
+  border: 1px solid #e9ebef;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+.challan-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 24px;
+  border-bottom: 1px solid #edf0f3;
+}
+
+.challan-panel-header h2,
+.violation-panel h2 {
+  margin: 0;
+  color: #252b36;
+  font-size: 17px;
+}
+
+.challan-panel-header p,
+.violation-panel p {
+  margin: 6px 0 0;
+  color: #9298a2;
+  font-size: 12px;
+}
+
+.challan-refresh {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  background: #fff;
+  border: 1px solid #e2e6ec;
+  border-radius: 7px;
+  color: #465267;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* TOOLBAR */
+
+.challan-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 24px;
+}
+
+.challan-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: min(420px, 100%);
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid #e4e7ec;
+  border-radius: 7px;
+  color: #9299a5;
+}
+
+.challan-search:focus-within {
+  border-color: #7897c2;
+}
+
+.challan-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #303744;
+  font-size: 12px;
+}
+
+.challan-filters {
+  display: flex;
+  gap: 6px;
+}
+
+.challan-filters button {
+  padding: 8px 13px;
+  background: #fff;
+  border: 1px solid #e5e8ed;
+  border-radius: 6px;
+  color: #747d8b;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.challan-filters button.active-filter {
+  background: #edf3fb;
+  border-color: #d7e3f3;
+  color: #315b91;
+  font-weight: 650;
+}
+
+/* TABLE */
+
+.challan-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.challan-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.challan-table thead {
+  background: #f8f9fb;
+}
+
+.challan-table th {
+  padding: 13px 18px;
+  color: #858c98;
+  font-size: 10px;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.challan-table td {
+  padding: 16px 18px;
+  border-top: 1px solid #f0f1f4;
+  color: #515967;
+  font-size: 12px;
+}
+
+.challan-table tbody tr:hover {
+  background: #fafbfd;
+}
+
+.challan-id {
+  color: #68778d;
+}
+
+.challan-registration {
+  color: #2c4d78;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.violation-name {
+  color: #424b5b;
+}
+
+.challan-amount {
+  color: #303846;
+}
+
+/* PAYMENT BADGES */
+
+.payment-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 650;
+  text-transform: capitalize;
+}
+
+.payment-paid {
+  background: #e9f7ef;
+  color: #238451;
+}
+
+.payment-pending {
+  background: #fff5df;
+  color: #ad791c;
+}
+
+.payment-unknown {
+  background: #f0f1f3;
+  color: #737985;
+}
+
+.challan-table-footer {
+  padding: 14px 24px;
+  border-top: 1px solid #edf0f3;
+  color: #9298a2;
+  font-size: 11px;
+}
+
+/* MESSAGES */
+
+.challan-message {
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 25px;
+  color: #9299a5;
+  font-size: 13px;
+  text-align: center;
+}
+
+.challan-error {
+  color: #c64c4c;
+}
+
+.challan-error button {
+  padding: 8px 14px;
+  background: #fff;
+  border: 1px solid #e3baba;
+  border-radius: 6px;
+  color: #b64c4c;
+  cursor: pointer;
+}
+
+.challan-loading {
+  animation: challan-spin 1s linear infinite;
+}
+
+@keyframes challan-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* VIOLATION OVERVIEW */
+
+.violation-panel {
+  padding: 22px 24px;
+}
+
+.violation-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.violation-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 13px 0;
+  border-bottom: 1px solid #f0f1f4;
+  color: #515967;
+  font-size: 12px;
+}
+
+.violation-item strong {
+  color: #303846;
+}
+
+.no-violations {
+  color: #9298a2;
+  font-size: 12px;
+}
+
+.pending-fine-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  padding: 15px;
+  background: #fff8eb;
+  border-radius: 8px;
+}
+
+.pending-fine-summary span {
+  color: #96713a;
+  font-size: 12px;
+}
+
+.pending-fine-summary strong {
+  color: #a46d17;
+  font-size: 17px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .challan-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .challan-stats {
+    gap: 10px;
+  }
+
+  .challan-stat-card {
+    padding: 13px;
+    gap: 10px;
+  }
+
+  .challan-stat-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .challan-stat-card h2 {
+    font-size: 19px;
+  }
+
+  .challan-stat-card span {
+    font-size: 10px;
+  }
+
+  .challan-panel-header {
+    padding: 17px;
+  }
+
+  .challan-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 14px 17px;
+  }
+
+  .challan-search {
+    width: auto;
+  }
+
+  .challan-filters {
+    justify-content: flex-start;
+  }
+
+  .violation-panel {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 380px) {
+  .challan-stats {
+    grid-template-columns: 1fr;
+  }
+}
